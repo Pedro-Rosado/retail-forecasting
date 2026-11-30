@@ -1,0 +1,17 @@
+# Data (M5 files are downloaded by scripts/01_prepare_data.py)
+data/
+
+# Generated results
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Claude
+CLAUDE.md
+literature_review.md
+
+# Logs
+outputs_02.log
